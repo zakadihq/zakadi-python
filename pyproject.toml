@@ -40,9 +40,9 @@ include = ["src/zakadi", "tests", "openapi/openapi.yaml", "README.md", "CHANGELO
 [dependency-groups]
 dev = [
     "datamodel-code-generator==0.83.0",
-    "lefthook>=2.1.14",
-    "pyyaml>=6.0.3",
-    "ruff>=0.16.9",
+    "lefthook>=2.3.1",
+    "pyyaml>=6.0.4",
+    "ruff>=0.17.6",
     "ty>=0.0.84",
 ]
 
